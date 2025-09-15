@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bay Area Pet Adoption • Adoption Form</title>
+</head>
+<body>
+<header id="top" class="site-header">
+  <h1>Adoption Form</h1>
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="adopt.html">Adoptable Pets</a></li>
+      <li><a href="apply.html" aria-current="page">Adoption Form</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Apply to Adopt</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Your Info</legend>
+        <p>
+          <label for="name">Full Name:</label><br>
+          <input id="name" name="name" type="text" required>
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input id="email" name="email" type="email" required>
+        </p>
+        <p>
+          <label for="phone">Phone:</label><br>
+          <input id="phone" name="phone" type="tel" placeholder="555-123-4567">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Pet Preference</legend>
+        <p>
+          <label for="pet">Which pet?</label><br>
+          <select id="pet" name="pet">
+            <option value="">-- Select --</option>
+            <option>Buddy (dog)</option>
+            <option>Luna (cat)</option>
+          </select>
+        </p>
+        <p>
+          <label for="date">Preferred visit date:</label><br>
+          <input id="date" name="date" type="date">
+        </p>
+        <p>
+          <label><input type="checkbox" name="hasPets"> I currently have other pets</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <label for="message">Anything we should know?</label><br>
+        <textarea id="message" name="message" rows="5" cols="30" placeholder="Tell us about your home, yard, schedule…"></textarea>
+      </p>
+
+      <p>
+        <label><input type="checkbox" name="agree" required> I confirm all information is accurate.</label>
+      </p>
+
+      <p>
+        <button type="submit">Submit Application</button>
+        <button type="reset">Reset</button>
+      </p>
+    </form>
+  </section>
+
+  <p><a href="#top">Back to Top ↑</a></p>
+</main>
+
+<footer class="site-footer">
+  <p>© 2025 Bay Area Pet Adoption • <a href="mailto:adopt@bayareapets.org">adopt@bayareapets.org</a></p>
+</footer>
+</body>
+</html>
